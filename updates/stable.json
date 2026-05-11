@@ -1,0 +1,9 @@
+{
+  "version": "1.1.0",
+  "buildNumber": 2,
+  "channel": "Release",
+  "downloadUrl": "https://github.com/YOURNAME/MatrixHoleOPTIMIZATOR/releases/download/v1.1.0/MatrixHoleOPTIMIZATOR_Setup_1.1.0.exe",
+  "mandatory": false,
+  "releaseNotes": "v1.1.0 - Major stability update:\n• Bulletproof Cloudflare bypass with full network state backup\n• Internet death protection - auto-rollback if connectivity breaks\n• Zapret conflict detection - never breaks your existing bypass\n• Splash screen with loading animation\n• Keyboard shortcuts (Ctrl+1-4)\n• Page transition animations\n• Tooltips on all navigation buttons\n• Empty state for server ping monitor\n• Consistent Midnight Glass UI polish",
+  "releaseDate": "2026-05-11"
+}

@@ -1,0 +1,9 @@
+{
+  "version": "2.1.0-beta",
+  "buildNumber": 5,
+  "channel": "Beta",
+  "downloadUrl": "https://github.com/YOURNAME/MatrixHoleOPTIMIZATOR/releases/download/v2.1.0-beta/MatrixHoleOPTIMIZATOR_Setup_2.1.0-beta.exe",
+  "mandatory": false,
+  "releaseNotes": "Beta: experimental features, UI improvements, new optimizer modules.",
+  "releaseDate": "2026-05-11"
+}
